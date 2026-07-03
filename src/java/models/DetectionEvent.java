@@ -8,6 +8,6 @@ package models;
  *
  * @author HPC
  */
-public class Model {
+public class DetectionEvent {
     
 }

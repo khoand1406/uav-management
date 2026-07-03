@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/Role.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/common/ServiceResult.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/AuditLog.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/dal/DBContext.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/BlackList.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/LoginLog.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/service/AuthService.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/GeoferenceViolation.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/ClassificationHistory.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/utils/PasswordUtils.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/TrackingPoint.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/UAV.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/controllers/LoginServlet.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/dal/UserDAO.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/LoginResult.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/ConnectionStatus.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/Reports.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/UAVType.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/DetectionEvent.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/UAVModel.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/SecurityStatus.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/GeoferenceZone.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/UserStatus.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/User.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/models/Owner.java</file>
+            <file>file:/D:/ProjectCode/NetbeansProject/uav-management/src/java/enume/OwnerType.java</file>
+        </group>
+    </open-files>
+</project-private>
